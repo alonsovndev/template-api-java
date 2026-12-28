@@ -59,7 +59,7 @@ Details: `docs/testing.md`.
 ## Git
 
 - Conventional Commits, enforced by `.githooks/commit-msg` and the PR-title check. No AI or tool co-author trailers.
-- Branch from `dev`: `feature/*`, `fix/*`, `chore/*`. PRs target `dev`. Never commit or push on `main` or `dev`.
+- Branch from updated `main`: short-lived `feat/*`, `fix/*`, `docs/*`, `chore/*` and other typed branches. Normal PRs target `main` and are squash-merged after required CI and review. Never commit or push directly to protected branches (`main`, `master`, or `dev`); do not reuse a merged working branch.
 - Do not commit, push, or bypass hooks (`--no-verify`) unless asked.
 
 ## Security
